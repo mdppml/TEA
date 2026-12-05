@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "The reference for this software is the published paper in preferred-citation."
+type: software
+title: "TEA: Targeted Edge-informed Attack"
+abstract: >-
+  TEA (Targeted Edge-informed Attack, IEEE SaTML 2026) is a targeted hard-label
+  attack on image classifiers that uses the target image's edges and needs about
+  seventy percent fewer queries in low-query settings. This repository is the
+  official code for the paper.
+authors:
+  - family-names: Swaminathan
+    given-names: Arjhun
+    orcid: "https://orcid.org/0009-0004-3223-4538"
+  - family-names: Akgün
+    given-names: Mete
+version: v1.0
+date-released: 2025-11-25
+doi: 10.5281/zenodo.18744010
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18744009
+    description: "Zenodo concept DOI, all versions of the code"
+  - type: doi
+    value: 10.5281/zenodo.18744010
+    description: "Zenodo version DOI, v1.0"
+  - type: doi
+    value: 10.1109/SaTML68715.2026.00048
+    description: "The published paper (IEEE SaTML 2026)"
+repository-code: "https://github.com/mdppml/TEA"
+url: "https://doi.org/10.1109/SaTML68715.2026.00048"
+license: MIT
+keywords:
+  - adversarial attacks
+  - hard-label attack
+  - decision-based attack
+  - label-only
+  - black-box attack
+  - targeted attack
+  - query-efficient
+  - image classification
+preferred-citation:
+  type: conference-paper
+  title: "Accelerating Targeted Hard-Label Adversarial Attacks in Low-Query Black-Box Settings"
+  authors:
+    - family-names: Swaminathan
+      given-names: Arjhun
+      orcid: "https://orcid.org/0009-0004-3223-4538"
+    - family-names: Akgün
+      given-names: Mete
+  collection-title: "2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)"
+  collection-type: proceedings
+  conference:
+    name: "IEEE Conference on Secure and Trustworthy Machine Learning (SaTML 2026)"
+  publisher:
+    name: IEEE
+  start: 756
+  end: 767
+  year: 2026
+  doi: 10.1109/SaTML68715.2026.00048
+  url: "https://ieeexplore.ieee.org/document/11691800/"
+  repository-code: "https://github.com/mdppml/TEA"
+  identifiers:
+    - type: other
+      value: "arXiv:2505.16313"
+      description: "arXiv preprint, https://arxiv.org/abs/2505.16313"

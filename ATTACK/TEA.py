@@ -1,3 +1,18 @@
+"""TEA: Targeted Edge-informed Attack.
+
+TEA (Targeted Edge-informed Attack, IEEE SaTML 2026) is a targeted hard-label attack on image classifiers that uses the target image's edges and needs about seventy percent fewer queries in low-query settings. This module implements it: an edge mask of the target image guides a global search, followed by patch-wise edge-informed updates, using only the label returned by the classifier.
+
+Paper:   Arjhun Swaminathan and Mete Akgün, "Accelerating Targeted Hard-Label
+         Adversarial Attacks in Low-Query Black-Box Settings", 2026 IEEE
+         Conference on Secure and Trustworthy Machine Learning (SaTML),
+         pp. 756-767.
+DOI:     10.1109/SaTML68715.2026.00048
+arXiv:   2505.16313
+Code:    https://github.com/mdppml/TEA (MIT License)
+
+Scope: image classifiers in the hard-label (decision-based, label-only)
+black-box setting.
+"""
 import torch.nn.functional as F
 import random
 import requests, json
